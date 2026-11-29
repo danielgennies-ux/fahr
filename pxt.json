@@ -1,0 +1,25 @@
+{
+    "name": "fahr",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "v3": "*",
+        "pxt-pybit": "github:siyeenove/pxt_pybit#v1.0.3"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "8.1.15",
+        "targetId": "calliopemini"
+    },
+    "supportedTargets": [
+        "calliopemini"
+    ],
+    "preferredEditor": "blocksprj"
+}
